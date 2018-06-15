@@ -1,4 +1,4 @@
-The atlas is developed using [Bookdown](https://bookdown.org/yihui/bookdown/). As a consequence, changes to its content are made by editing rmarkdown files (i.e. files that end in ".Rmd", such as _acknowledgements.Rmd_). The [rmarkdown format](https://rmarkdown.rstudio.com)---an extension of the [markdown format](https://www.markdownguide.org/)---has commands for formatting text (e.g. making lists, or italicizing, underlining, and bolding text) and inserting content (e.g. images or videos). [Click here for a cheat-sheet detailing the standard rmarkdown commands](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Additionally, the atlas provides extra commands for advanced text formatting (e.g. specifying the location of the reference list). These extra commands must specified using the following format, where the command---`reference_list()` in this example---is enclosed in triple back-ticks and `{r}` follows the first set of triple back-ticks:
+The atlas is developed using [Bookdown](https://bookdown.org/yihui/bookdown/). As a consequence, changes to its content are made by editing rmarkdown files (i.e. files that end in ".Rmd", such as _acknowledgements.Rmd_). The [rmarkdown format](https://rmarkdown.rstudio.com)---an extension of the [markdown format](https://www.markdownguide.org/)---has commands for formatting text (e.g. making lists, or italicizing, underlining, and bolding text) and inserting content (e.g. images or videos). [Click here for a cheat-sheet detailing the standard rmarkdown commands](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Additionally, the atlas provides extra commands for advanced formatting (e.g. specifying the location of the reference list or inserting maps for a particular species). Please note that these extra commands must specified using a special format, where the command---`reference_list()` in this example---is enclosed in triple back-ticks and `{r}` follows the first set of triple back-ticks:
 
     ```{r}
     reference_list()
@@ -14,9 +14,6 @@ The commands are listed below.
 * `start_page()`: Reset the page counter to one. This command only affects the document version of the atlas.
 * `start_two_column_layout`: Start formatting a block of text in a two column format. This command only affects the document version of the atlas.
 * `end_two_column_layout`: Stop formatting a block of text in a two column format. This command only affects the document version of the atlas.
-
-Finally, the atlas also provides commands for programmatically inserting headers, images, and widgets. These commands must also be enclosed in triple back-ticks with `{r}` following the first set of back-ticks.
-
 * `species_title()`: Insert a title showing the scientific name and common name for the species.
 * `render_species_audio()`: Insert an audio player to listen to the audio links associated with the species. This command only affects the online website version of the atlas.
 * `render_species_graph()`: Insert a graph displaying eBird data for the species.
