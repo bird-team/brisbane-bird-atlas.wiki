@@ -1,4 +1,4 @@
-The atlas source code is distributed with a Makefile to execute commands. These commands can be used to perform a range of tasks, such as updating species' maps and figures, and previewing the atlas locally. Below is a list of the available commands.
+The atlas source code is distributed with a Makefile to execute commands. These are executed from the command prompt (or bash terminal) and can be used to perform a range of tasks, such as updating species' maps and figures, and previewing the atlas locally. Below is a list of the available commands.
 
 * `make all`: Fetch a copy of the latest version of the [build environment](https://github.com/bird-team/build-env) (using `make pull_image`) and build a local preview of the atlas (using `make book`). After running this command, the local preview of the atlas can be found in the **_book** directory. The atlas website can be previewed by opening the **_book/index.html** file, and the atlas document can be previewed by opening the **_book/brisbane-bird-atlas.pdf** file.
 * `make clean`: Delete the local preview of the atlas. Specifically, this command will delete the **_book/index.html** folder and its contents.
