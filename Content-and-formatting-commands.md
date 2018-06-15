@@ -1,10 +1,12 @@
-The atlas is developed using [Bookdown](https://bookdown.org/yihui/bookdown/). As a consequence, changes to its content are made by editing rmarkdown files (i.e. files that end in ".Rmd", such as _acknowledgements.Rmd_). The [rmarkdown format](https://rmarkdown.rstudio.com)---an extension of the [markdown format](https://www.markdownguide.org/)---has commands for formatting text (e.g. making lists, or italicizing, underlining, and bolding text) and inserting content (e.g. inserting images or videos). Below is a cheat-sheet detailing the standard rmarkdown commands.
+The atlas is developed using [Bookdown](https://bookdown.org/yihui/bookdown/). As a consequence, changes to its content are made by editing rmarkdown files (i.e. files that end in ".Rmd", such as _acknowledgements.Rmd_). The [rmarkdown format](https://rmarkdown.rstudio.com)---an extension of the [markdown format](https://www.markdownguide.org/)---has commands for formatting text (e.g. making lists, or italicizing, underlining, and bolding text) and inserting content (e.g. images or videos). Below is a cheat-sheet detailing the standard rmarkdown commands.
 
+<div style="padding-bottom=\"30px\";">
 <object data="rmarkdown-cheatsheet-online.pdf" type="application/pdf" width="700px" height="700px">
     <embed src="rmarkdown-cheatsheet-online.pdf">
         This browser does not support PDFs. Please download the PDF to view it: <a href="rmarkdown-cheatsheet-online.pdf">Download PDF</a>.</p>
     </embed>
 </object>
+</div>
 
 The atlas also provides extra commands for formatting text that are specific to the atlas (e.g. specifying the location of the reference list). These commands must specified using the following format, where the command is enclosed in triple back-ticks and `{r}` follows the first set of triple back-ticks:
 
