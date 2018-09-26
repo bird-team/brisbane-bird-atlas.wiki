@@ -1,4 +1,4 @@
-# Atlas of the Birds of Brisbane wiki.
+# Atlas of the Birds of Brisbane wiki
 
 
 ---
