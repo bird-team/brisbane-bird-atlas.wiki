@@ -30,6 +30,8 @@ Edits---in the form of a pull request---won't be integrated into the official ve
 
 #### How can I change the threat status for a species?
 
+#### How can I specify if a species' map should display only land-based, marine, or both types of sampling grid cells?
+
 #### How can I change which graphs should be displayed for a particular species?
 
 #### How can I change which maps should be displayed for a particular species?
