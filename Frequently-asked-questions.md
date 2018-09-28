@@ -117,7 +117,7 @@ Please note that atlas administrators are generally responsible for this task. I
 4. Decide which graphs should be displayed. The following codes are used to represent the graphs: (`1`) reporting rate by vegetation, (`2`) elevation by month, (`3`) reporting rate by month, (`4`) count of records by month, (`5`) breeding activity by month, and (`6`) reporting rate by year.
 5. Enter the codes for the desired graph into the "graphs" column, in order of preference and delimited by underscores. For instance, if the elevation by month graph is required, then enter the value `2` into the cell. If the reporting rate by year and reporting rate by month graphs are required, enter the value `6_3` into the cell.
 6. Save and close the spreadsheet.
-7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using new graphs.
 
 #### How can I change which maps should be displayed for a particular species?
@@ -149,7 +149,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `graphs` field contains parameters that correspond to the species' maps. Here, you can specify the height and width (in inches) of images based on the number of panels that they contain. Now, change the numbers as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas PDF document using the new maps.
 
 #### How can I change the color ramp used for the species' reporting rates in the maps?
@@ -179,7 +179,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `breeding_activity_names` contains codes for records that observed breeding (e.g. `NY`). Now, change the activity codes as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### How can I specify the minimum number of total checklists required for a grid cell to be considered adequately sampled for reporting rate calculations?
@@ -222,7 +222,7 @@ Please note that atlas administrators are generally responsible for this task. I
 4. Copy the new vegetation data (in shapefile format) into this directory.
 5. Update the atlas' parameters to ensure that the atlas codebase reads the vegetation class names from the correct column in the shapefile's attribute table. To do this, open the YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program), look for the `vegetation`, and then change the value associated with the `class_column_name` subfield to the correct column name in the new data. Next, save and close the  YAML _data/parameters/parameters.yml_ configuration file.
 6. Create a new new zipfile using the new vegetation shapefile data (typically files with the `.shp`, `.prj`, `.shx`, and `.dbf` extensions).
-7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### How can I update the underlying data used for calculating reporting rates by elevation?
@@ -232,7 +232,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Navigate to the _data/elevation_ directory.
 3. Delete the [ESRI Grid data](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm) inside this directory (typically files with the `.grd`, `.gri`, and `.vrt` extensions).
 4. Copy the new elevation data (in ESRI Grid format) into this directory.
-5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### How can I change the names of the different vegetation classes?
@@ -246,7 +246,7 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Edit the text in the column that corresponds to the name of the vegetation class. You can find this out by opening the _data/parameters/parameters.yml_ file in Notepad (or similar plain text editing program), looking for the `vegetation`, and then observing the value associated with the `class_column_name` subfield.
 7. Save and close the dBASE file.
 8. Delete the zipfile inside this directory, and create a new zipfile using the vegetation shapefile data (typically files with the `.shp`, `.prj`, `.shx`, and `.dbf` extensions).
-9. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+9. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 10. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### Where can I get the raw data that underpins the atlas?
