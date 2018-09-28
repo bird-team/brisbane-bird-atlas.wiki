@@ -66,6 +66,14 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I add an audio track for a species?
 
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose an audio track for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify or add a new audio track for a species, please follow these instructions:
+1. Find the URL for the desired audio track.
+2. Clone the repository to your computer.
+3. Open the _data/audio/audio.xlsx_ spreadsheet file.
+4. Find the row that corresponds to the species which needs updating. If the species is not present in this file, then add create a new row using its scientific name as it appears in the _data/species/atlas_list_ spreadsheet file.
+5. Fill in the details for the new audio track.
+6. Save and close the spreadsheet.
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website using the audio track.
 
 #### How can I remake all the species' graphs, maps, tables, and interactive widgets?
 
