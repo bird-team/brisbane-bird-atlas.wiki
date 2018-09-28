@@ -20,7 +20,7 @@ From the [official bookdown website](https://bookdown.org/), "The bookdown packa
 
 #### What is YAML?
 
-### What is eBird?
+#### What is eBird?
 
 #### How can I contribute to this atlas?
 
