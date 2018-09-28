@@ -168,7 +168,7 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I specify (or change) the name of an atlas grid cell?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the threshold, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the name for a grid cell, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open the _data/grid/grid.dbf_ dBASE file in Excel (or similar spreadsheet editing program).
 3. Find the row which corresponds to the grid cell of interest.
@@ -179,21 +179,39 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
+1. Clone the repository to your computer.
+2. Navigate to the _data/vegetation_ directory.
+3. Delete the zipfile inside this directory.
+4. Copy the new vegetation data (in shapefile format) into this directory.
+5. Update the atlas' parameters to ensure that the atlas codebase reads the vegetation class names from the correct column in the shapefile's attribute table. To do this, open the YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program), look for the `vegetation`, and then change the value associated with the `class_column_name` subfield to the correct column name in the new data. Next, save and close the  YAML _data/parameters/parameters.yml_ configuration file.
+6. Create a new new zipfile using the new vegetation shapefile data (typically files with the `.shp`, `.prj`, `.shx`, and `.dbf` extensions).
+7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
+
 #### How can I update the underlying data used for calculating reporting rates by elevation?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the elevation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
+1. Clone the repository to your computer.
+2. Navigate to the _data/elevation_ directory.
+3. Delete the [ESRI Grid data](http://desktop.arcgis.com/en/arcmap/10.3/manage-data/raster-and-images/esri-grid-format.htm) inside this directory (typically files with the `.grd`, `.gri`, and `.vrt` extensions).
+4. Copy the new elevation data (in ESRI Grid format) into this directory.
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### How can I change the names of the different vegetation classes?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a vegetation class has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the threshold, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a vegetation class has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the name for a vegetation class, please follow these instructions:
 1. Clone the repository to your computer.
 2. Navigate to the _data/vegetation_ directory.
 3. Unzip the zipfile inside this directory.
 4. Open the dBASE file inside the directory (i.e. the file with the `.dbf` extension) using Excel (or similar spreadsheet editing program).
 5. Find the row which corresponds to the vegetation class of interest.
 6. Edit the text in the column that corresponds to the name of the vegetation class. You can find this out by opening the _data/parameters/parameters.yml_ file in Notepad (or similar plain text editing program), looking for the `vegetation`, and then observing the value associated with the `class_column_name` subfield.
-5. Save and close the dBASE file.
-6. Delete the zipfile inside this directory, and create a new zipfile using the vegetation shapefile data (typically files with the `.shp`, `.prj`, `.shx`, and `.dbf` extensions).
-5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
-6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
+7. Save and close the dBASE file.
+8. Delete the zipfile inside this directory, and create a new zipfile using the vegetation shapefile data (typically files with the `.shp`, `.prj`, `.shx`, and `.dbf` extensions).
+9. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
+10. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### Where can I get the raw data that underpins the atlas?
 
@@ -219,7 +237,7 @@ Please note that the update process should only be attempted by an atlas adminis
 
 #### Where is the atlas backed up?
 
-A complete back up of the atlas can be found in the separate [GitLab repository](https://gitlab.com/bird-team/brisbane-bird-atlas-backup). Please note that this repository is private and so cannot be viewed without authorization from an administrator.
+A complete back up of the atlas can be found in a [GitLab repository](https://gitlab.com/bird-team/brisbane-bird-atlas-backup). Please note that this repository is private and so cannot be viewed without authorization from one of the atlas' administrators.
 
 #### What license is this project distributed under?
 
