@@ -1,16 +1,32 @@
 #### I have a question - who should I contact?
 
-#### What is GitHub?
+Please [create an issue](https://github.com/bird-team/brisbane-bird-atlas/issues/new) on the repository's issue tracker.
 
 #### Do I need to make a GitHub account?
 
-#### What is Bookdown?
+If you wish to contribute to this project, you will need to [create a GitHub account](https://github.com/join?source=header-home).
 
-#### What is Markdown?
+#### What is GitHub?
+
+Broadly speaking, [GitHub](https://github.com) is a website for managing software projects. It provides utilities for managing different versions of software (using [Git](https://git-scm.com/)), facilitating discussions about past and proposed changes to software (using issue trackers), and integrating other online services into the software release process (such as building and serving websites from raw code).
+
+#### What is bookdown?
+
+From the [official bookdown website](https://bookdown.org/), "The bookdown package is an open-source [R](https://www.r-project.org/) package that facilitates writing books and long-form articles/reports with [R Markdown](https://rmarkdown.rstudio.com/)". This atlas is built using the bookdown package because (i) bookdown supports basic text formatting (e.g. italics, bold, hyperlinks, lists using the Markdown format), (ii) bookdown can produce an interactive website and PDF document version of the atlas from the same underlying plain text files (e.g. entries for the Magpie Goose in the PDF docuemnt and the interactive website can be edited by updating the [_Anseranas-semipalmata.Rmd_ file in the repository](https://github.com/bird-team/brisbane-bird-atlas/blob/master/Anseranas-semipalmata.Rmd), (iii) bookdown is designed to work seamlessly with GitHub, so that individuals can easily contribute new sections or edits to the book using an online interface, and (iv) bookdown is compatible with continuous integration services so that the entire atlas website and PDF document can be rebuilt automatically every time an individual contributes a new change to the atlas. Although contributors will not need to interact with the bookdown package itself---since contributors need only edit the R Markdown files and submit pull requests to edit the atlas---the [official bookdown book](https://bookdown.org/yihui/bookdown/) (which is also written in bookdown) provides a comprehensive introduction to bookdown.
+
+#### What is Markdown? And what is R Markdown?
+
+[According to GitHub](https://guides.github.com/features/mastering-markdown/), "Markdown is a lightweight and easy-to-use syntax for styling [...] writing [...]". This means that writing in plain text documents can be styled (e.g. bolded, italicized, represented as a list, assigned a heading, etc.) using specific combinations of characters. For instance, bold text can be specified by enclosing the desired text in "**" (e.g. `**insert text here**`).
 
 #### What is YAML?
 
+### What is eBird?
+
 #### How can I contribute to this atlas?
+
+#### What form of English spelling should be used?
+
+This project follows the XXXX dictionary. For spelling concerns, please refer to XXXX.
 
 #### Why doesn't the atlas website (or PDF document) contain my edits?
 

@@ -1,8 +1,34 @@
 # Atlas of the Birds of Brisbane wiki
 
+Here you will find several documents that outline how the atlas works and how you can contribute to it. These documents detail (i) instructions for atlas administrators on maintaining the atlas, (ii) advanced commands for formatting atlas content (e.g. text, images, interactive widgets), and (iii) the various data set used to produce the maps, graphs, and tables present within the atlas. We also provide a _Frequently asked questions_ section. For convenience, we have listed these questions below and you can click on them to read their answers. If you have any suggestions for improving these documents or have any remaining questions, please [create an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new).
 
----
-
-Generously supported by Birds Queensland.
-
-![](https://github.com/bird-team/brisbane-bird-atlas/raw/master/assets/misc/bq-logo.png)
+* [I have a question - who should I contact?]()
+* [Do I need to make a GitHub account?]()
+* [What is GitHub?]()
+* [What is bookdown?]()
+* [What is Markdown? And what is R Markdown?]()
+* [What is YAML?]()
+* [What is eBird?]()
+* [How can I contribute to this atlas?]()
+* [What form of English spelling should be used?]()
+* [Why doesn't the atlas website (or PDF document) contain my edits?]()
+* [How can I update the atlas with a new version of the eBird data set?]()
+* [How can I format the text for the PDF document version of the atlas (e.g. insert a page break)?]()
+* [How can I add a new species to the atlas?]()
+* [How can I change the common name for a species?]()
+* [How can I specify (or change) which image should be used for the species' profile picture?]()
+* [How can I add an audio track for a species?]()
+* [How can I change the threat status for a species?]()
+* [How can I specify if a species' map should display only land-based, marine, or both types of sampling grid cells?]()
+* [How can I change which graphs should be displayed for a particular species?]()
+* [How can I change which maps should be displayed for a particular species?]()
+* [How can I change the size of the images containing the species' maps?]()
+* [How can I change the size of the images containing species' graphs?]()
+* [How can I change the color ramp used for the species' reporting rates in the maps?]()
+* [How can I specify which eBird sampling protocols should be excluded from reporting rates?]()
+* [How can I specify which eBird breeding activity codes should be used for reporting breeding?]()
+* [How can I specify the minimum number of total checklists required for a grid cell to be considered adequately sampled for reporting rate calculations?]()
+* [How can I specify the minimum number of total sampling events required for a grid cell to be considered adequately sampled for species' detection?]()
+* [How can I specify (or change) the name of an atlas grid cell?]()
+* [How can I change the names of the different vegetation classes?]()
+* [Where is the atlas backed up?](_
