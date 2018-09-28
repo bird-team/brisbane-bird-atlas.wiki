@@ -38,15 +38,37 @@ Edits---in the form of a pull request---won't be integrated into the official ve
 
 #### How can I format the text for the PDF document version of the atlas (e.g. insert a page break)?
 
+The atlas provides various commands for advanced text formatting. Please consult the [Content and formatting commands guide](https://github.com/bird-team/brisbane-bird-atlas/wiki/Content-and-formatting-commands).
+
 #### How can I add a new species to the atlas?
 
 #### How can I change the common name for a species?
 
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a species has been assigned an incorrect common name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To change the common name for a particular species, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/species/atlas_list.xlsx_ file.
+3. Find the row that corresponds to the species which needs updating.
+4. Change the data in the "species_preferred_English_name" as desired.
+5. Save and close the spreadsheet.
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new common names.
+
 #### How can I specify (or change) which image should be used for the species' profile picture?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose a new profile picture for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify an image for a species' profile picture, please follow these instructions:
+1. To make sure that the new profile image remains available in the future, upload it to the atlas' [Flickr account](https://www.flickr.com/photos/159495711@N04/).
+2. Now find the URL for the image. To achieve this, (i) click on the "You" button in the menu for a list of all the photos, (ii) scroll down to find the photo that you just uploaded, (iii) click on the desired photo, (iv) click on the download button (![Download button](download-btn.png)), (iv) right click on the desired image size, and (v) select "Copy link address". For more information, see [Flickr's official help page on finding the URL for images](https://help.flickr.com/en_us/get-the-url-of-a-flickr-photo-S1Hnnmjym).
+2. Clone the repository to your computer.
+3. Open the _data/species/atlas_list.xlsx_ file.
+4. Find the row that corresponds to the species which needs updating.
+5. Copy the image URL into the "profile_url" column.
+6. Save and close the spreadsheet.
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new photo.
 
 #### How can I add an audio track for a species?
 
+
 #### How can I remake all the species' graphs, maps, tables, and interactive widgets?
+
 9. Open the command prompt (or terminal) and execute the command `make assets` to remake all the species' graphs, maps, tables, and interactive widgets. Note that you may encounter errors if species' have been specified to have graphs (i.e. non-blank cells in the "graphs" column) and they are not associated with any records. To fix this, identify which species are causing the problem and ensure that they have blank cells in the "graphs" column. If you encountered errors, you will need to rerun the command until no errors are output. **Note that this process can take several days to execute on a standard desktop computer.** You can speed this up by modifying the `threads` parameter in the _data/parameters/parameters.yml_ configuration file.
 10. Now that you have created all the graphs, maps, tables, and widgets for the atlas using the new version of the database---which should be present in the _assets/graphs_, _assets/tables_, _assets/tables_, _assets/widgets_ directories---you need to push them to the online storage location so that they can be used when building newer versions of the atlas. To achieve this, execute the command `make push_assets`. **Please note that executing this command is dangerous because it will overwrite the previous version of maps, graphs, tables, and widgets used by the atlas.**. Also, note that you will require a copy of the _.Renviron_ file that contains secret tokens for interacting with the `brisbane-bird-atlas` repository. This file should be located in your HOME directory (e.g. `C:\\Users\\$USER\\Documents` or `/home/$USER`).
 
