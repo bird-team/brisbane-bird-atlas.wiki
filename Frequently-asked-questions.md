@@ -58,7 +58,7 @@ Please note that atlas administrators are generally responsible for this task. I
 3. Find the row that corresponds to the species which needs updating.
 4. Change the data in the "iucn_threat_status", "national_threat_status", or "qld_threat_status" column as needed (these correspond to the species' IUCN Red List status, national threat status, and Queensland status respectively).
 5. Save and close the spreadsheet.
-6. Now you will need to [remake the atlas tables and push them to the atlas' online storage]().
+6. Now you will need to [remake the atlas' tables and push them to the atlas' online storage]().
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using tables.
 
 #### How can I specify if a species' map should display only land-based, marine, or both types of sampling grid cells?
@@ -69,7 +69,7 @@ Please note that atlas administrators are generally responsible for this task. I
 3. Find the row that corresponds to the species which needs updating.
 4. Change the data in the "distribution" column to one of `land`, `marine` or `both`.
 5. Save and close the spreadsheet.
-6. Now you will need to [remake the atlas graphs, maps, tables, and widgets and push them to the atlas' online storage]().
+6. Now you will need to [remake the atlas' graphs, maps, tables, and widgets and push them to the atlas' online storage]().
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
 
 #### How can I change which graphs should be displayed for a particular species?
@@ -81,7 +81,7 @@ Please note that atlas administrators are generally responsible for this task. I
 4. Decide which graphs should be displayed. The following codes are used to represent the graphs: (`1`) reporting rate by vegetation, (`2`) elevation by month, (`3`) reporting rate by month, (`4`) count of records by month, (`5`) breeding activity by month, and (`6`) reporting rate by year.
 5. Enter the codes for the desired graph into the "graphs" column, in order of preference and delimited by underscores. For instance, if the elevation by month graph is required, then enter the value `2` into the cell. If the reporting rate by year and reporting rate by month graphs are required, enter the value `6_3` into the cell.
 6. Save and close the spreadsheet.
-7. Now you will need to [remake the atlas graphs and push them to the atlas' online storage]().
+7. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using new graphs.
 
 #### How can I change which maps should be displayed for a particular species?
@@ -93,7 +93,7 @@ Please note that atlas administrators are generally responsible for this task. I
 4. Decide which maps should be displayed. The following codes are used to represent the maps: (`1`) reporting rates across the entire year, (`2`) reporting rates in summer, (`3`) reporting rates in autumn, (`4`) reporting rates in winter, (`5`) reporting rates in spring, and (`6`) detection.
 5. Enter the codes for the desired maps into the "maps" column, in order of preference and delimited by underscores. For instance, if just the reporting rate across the entire year is required, then enter the value `1` into the cell. If the reporting rate in autumn and winter are desired, then enter the value `3_4` into the cell.
 6. Save and close the spreadsheet.
-7. Now you will need to [remake the atlas maps and interactive widgets and push them to the atlas' online storage]().
+7. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage]().
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and widgets.
 
 #### How can I change the size of the images containing the species' maps?
@@ -103,7 +103,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps. Here, you can specify the height and width (in inches) of images based on the number of panels that they contain. Now, change the numbers as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas maps and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' maps and push them to the atlas' online storage]().
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas PDF document using the new maps.
 
 #### How can I change the size of the images containing species' graphs?
@@ -113,7 +113,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `graphs` field contains parameters that correspond to the species' maps. Here, you can specify the height and width (in inches) of images based on the number of panels that they contain. Now, change the numbers as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas graphs and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas PDF document using the new maps.
 
 #### How can I change the color ramp used for the species' reporting rates in the maps?
@@ -123,7 +123,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps, and the subfield `colours` contains color codes for generating the color ramp  in [hex format](https://en.wikipedia.org/wiki/Web_colors). Here, you can specify the desired colors for the color ramp in order from the color that should be assigned to the lowest reporting rate to the color that should be assigned to the greatest reporting rate. Now, change the color codes as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas maps and interactive widgets and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage]().
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How can I specify which eBird sampling protocols should be excluded from reporting rates?
@@ -133,25 +133,49 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `omit_protocol_names` contains codes for sampling events that should be excluded from reporting rate calculations (e.g. `Incidental`). Now, change the protocols as desired. If multiple protocols should be excluded, be sure to use the YAML format for specifying multiple values (e.g. see the `breeding_activity_names` subfield for example).
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas graphs, maps, tables, and interactive widgets and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs, maps, tables, and interactive widgets and push them to the atlas' online storage]().
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
 
 #### How can I specify which eBird breeding activity codes should be used for reporting breeding?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird acitivity codes should be used to monitor breeding activity, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the activity codes used to monitor breeding, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird activity codes should be used to monitor breeding activity, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the activity codes used to monitor breeding, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
-3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `breeding_activity_names` contains codes for records that observed breeding (e.g. `NY`). Now, change the protocols as desired.
+3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `breeding_activity_names` contains codes for records that observed breeding (e.g. `NY`). Now, change the activity codes as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas graphs and push them to the atlas' online storage]().
+5. Now you will need to [remake the atlas' graphs and push them to the atlas' online storage]().
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs.
 
 #### How can I specify the minimum number of total checklists required for a grid cell to be considered adequately sampled for reporting rate calculations?
 
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe the current threshold is inappropriate, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the threshold, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
+3. The `maps` field contains parameters that correspond to the species' maps and interactive widgets, and the subfield `minimum_required_checklists` contains the minimum number of total checklists required for a grid cell to be considered adequately sampled for calculating reporting rates. Now, change the threshold as desired.
+4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage]().
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
+
 #### How can I specify the minimum number of total sampling events required for a grid cell to be considered adequately sampled for species' detection?
 
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe the current threshold is inappropriate, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the threshold, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
+3. The `maps` field contains parameters that correspond to the species' maps and interactive widgets, and the subfield `minimum_required_events` contains the minimum number of total sampling events required for a grid cell to be considered adequately sampled for detection. Now, change the threshold as desired.
+4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage]().
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How can I specify (or change) the name of an atlas grid cell?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the threshold, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/grid/grid.dbf_ file in Excel (or similar spreadsheet editing program).
+3. Find the row which corresponds to the grid cell of interest.
+4. Edit the text in the "name" column to the desired name for the grid cell.
+5. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' online storage]().
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
+
 
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
