@@ -1,10 +1,10 @@
 #### I have a question - who should I contact?
 
-Please [create an issue](https://github.com/bird-team/brisbane-bird-atlas/issues/new) on the repository's issue tracker.
+Please [create an issue](https://github.com/bird-team/brisbane-bird-atlas/issues/new) on the repository's issue tracker. Although you could email one of the atlas' administrators directly, creating an issue is much preferred because (i) it helps us keep track of your problem, (ii) it allows multiple people to respond, and so we might be able resolve your issue in more timely manner, (iii) it provides a public record such that if other people encounter the same issue in the future, then they can see how it was resolved. If you feel that your question is of a sensitive nature, please contact <a href="javascript:location='mailto:\u0072\u002e\u0066\u0075\u006c\u006c\u0065\u0072\u0040\u0075\u0071\u002e\u0065\u0064\u0075\u002e\u0061\u0075';void 0">Richard Fuller</a>.
 
 #### Do I need to make a GitHub account?
 
-If you wish to contribute to this project, you will need to [create a GitHub account](https://github.com/join?source=header-home).
+If you wish to contribute to this project, you will need to [create a GitHub account](https://github.com/join?source=header-home). You do not need a GitHub account to view that atlas online or download the PDF document version of the atlas.
 
 #### What is GitHub?
 
@@ -26,11 +26,11 @@ From the [official bookdown website](https://bookdown.org/), "The bookdown packa
 
 #### What form of English spelling should be used?
 
-This project follows the XXXX dictionary. For spelling concerns, please refer to XXXX.
+All text in the atlas should follow the Australian English (`en-AU`) dictionary.
 
 #### Why doesn't the atlas website (or PDF document) contain my edits?
 
-Edits---in the form of a pull request---won't be integrated into the official version of the atlas until they have been accepted by a project administrator. After the pull request has been accepted, it takes approximately 20 minutes for the PDF document to be rebuilt and approximately 60 minutes for the website to be rebuilt. You can monitor the progress of the atlas being being rebuilt by visiting the project's continuous integration services (i.e. [SemaphoreCI for the website](https://semaphoreci.com/bird-team-bot/brisbane-bird-atlas/branches/master) and [TravisCI for the PDF document](https://travis-ci.org/bird-team/brisbane-bird-atlas)).
+Edits---in the form of a pull request---won't be integrated into the official version of the atlas until they have been accepted by a project administrator. After the pull request has been accepted, it takes approximately 20 minutes for the PDF document to be rebuilt and approximately 60 minutes for the website to be rebuilt. You can monitor the progress of the atlas being being rebuilt by visiting the project's continuous integration services (i.e. [CircleCI for the website](https://circleci.com/gh/bird-team/brisbane-bird-atlas) and [TravisCI for the PDF document](https://travis-ci.org/bird-team/brisbane-bird-atlas)). For convenience, you can visit these web pages by clicking on their respective badges on the repository's welcome (_README.md_) page.
 
 #### How can I update the atlas with a new version of the eBird data set?
 
