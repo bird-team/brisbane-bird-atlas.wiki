@@ -35,3 +35,9 @@ If you have any suggestions for improving these documents or have any remaining 
 * [How can I change the names of the different vegetation classes?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-change-the-names-of-the-different-vegetation-classes)
 * [Where is the atlas backed up?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#where-is-the-atlas-backed-up)
 * [What license is this project distributed under?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#what-license-is-this-project-distributed-under)
+
+---
+
+Generously supported by Birds Queensland.
+
+![](assets/misc/bq-logo.png)
