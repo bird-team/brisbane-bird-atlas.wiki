@@ -40,4 +40,4 @@ If you have any suggestions for improving these documents or have any remaining 
 
 Generously supported by Birds Queensland.
 
-![](assets/misc/bq-logo.png)
+![](https://github.com/bird-team/brisbane-bird-atlas/raw/master/assets/misc/bq-logo.png)
