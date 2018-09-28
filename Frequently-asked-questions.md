@@ -26,7 +26,7 @@ From the [official bookdown website](https://bookdown.org/), "The bookdown packa
 
 #### What form of English spelling should be used?
 
-All text in the atlas should follow the Australian English (`en-AU`) dictionary.
+We prefer that spellings follow the Australian English (`en-AU`) dictionary.
 
 #### Why doesn't the atlas website (or PDF document) contain my edits?
 
