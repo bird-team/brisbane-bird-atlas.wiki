@@ -215,6 +215,10 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
+#### How do I remake the images for the Atlas surveyor sheet?
+
+TODO
+
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
@@ -255,7 +259,7 @@ Please note that atlas administrators are generally responsible for this task. I
 
 The atlas uses a copy of the [eBird database](https://ebird.org) that only contains records for the Brisbane region. Although the exact version of the data used by the atlas can be downloaded from the [_data/records_ directory](https://github.com/bird-team/brisbane-bird-atlas/tree/master/data/records), we highly recommend that you download the latest version of the [eBird database](https://ebird.org/science/download-ebird-data-products) for your own work.
 
-##### How can I incorporate my personal observations to the atlas?
+#### How can I incorporate my personal observations to the atlas?
 
 The atlas is designed to work exclusively with [eBird](https://ebird.org/) data. As such, the atlas cannot display observation data that is not present in the [eBird database](https://ebird.org/science/download-ebird-data-products). We kindly request that you [create an eBird account](https://secure.birds.cornell.edu/cassso/account/create?service=https://ebird.org/login/cas?portal=ebird) and submit your data to the eBird database. Please note that we only update the copy of the eBird database used for making species' maps, graphs, and tables once every few months or so, and so it might be a few months before your data appears in the atlas.
 
