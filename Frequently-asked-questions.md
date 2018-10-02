@@ -1,6 +1,6 @@
 #### I have a question - who should I contact?
 
-Please [create an issue](https://github.com/bird-team/brisbane-bird-atlas/issues/new) on the repository's issue tracker. Although you could email one of the atlas' administrators directly, creating an issue is much preferred because (i) it helps us keep track of your problem, (ii) it allows multiple people to respond, and so we might be able resolve your issue in more timely manner, (iii) it provides a public record such that if other people encounter the same issue in the future, then they can see how it was resolved. If you feel that your question is of a sensitive nature, please contact <a href="javascript:location='mailto:\u0072\u002e\u0066\u0075\u006c\u006c\u0065\u0072\u0040\u0075\u0071\u002e\u0065\u0064\u0075\u002e\u0061\u0075';void 0">Richard Fuller</a>.
+Please [create an issue](https://github.com/bird-team/brisbane-bird-atlas/issues/new) on the repository's issue tracker. Although you could email one of the atlas administrators directly, creating an issue is much preferred because (i) it helps us keep track of your problem, (ii) it allows multiple people to respond, and so we might be able resolve your issue in more timely manner, (iii) it provides a public record such that if other people encounter the same issue in the future, then they can see how it was resolved. If you feel that your question is of a sensitive nature, please contact <a href="javascript:location='mailto:\u0072\u002e\u0066\u0075\u006c\u006c\u0065\u0072\u0040\u0075\u0071\u002e\u0065\u0064\u0075\u002e\u0061\u0075';void 0">Richard Fuller</a>.
 
 #### What is GitHub?
 
@@ -28,7 +28,7 @@ From the [official bookdown website](https://bookdown.org/), "The bookdown packa
 
 #### How can I contribute to this atlas?
 
-**TODO**
+You can contribute to the atlas by (i) identifying a page or section to which you would like to contribute, (ii) navigating to that section in the online version of the atlas, (iii) clicking the edit icon on the website's menu bar (![Edit Button](edit-btn.png)), (iv) editing plain text file, and (v) [submitting a pull request](https://help.github.com/articles/about-pull-requests/) (i.e. a request to merge your changes into the main version of the atlas). You will need a GitHub account to do this. If you wish make large changes or edits to the text, then [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new) to discuss it with the atlas administrators. When making large changes to a page or section, you might find it useful to first draft the edits in a separate program (e.g. Notepad) so that you can save the file to your computer and resume editing at a later date (e.g. in case your web browser crashes or you need to shut off your computer).
 
 #### What form of English spelling should be used?
 
@@ -43,6 +43,15 @@ Edits---in the form of a pull request---won't be integrated into the official ve
 The atlas provides various commands for advanced text formatting. Please consult the [Content and formatting commands guide](https://github.com/bird-team/brisbane-bird-atlas/wiki/Content-and-formatting-commands).
 
 #### How can I add a new species to the atlas?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a new species should be added to the atlas, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To add a new species, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/species/atlas_list.xlsx_ file.
+3. Create a new row for the species and fill in all the columns following conventions (see other FAQs for information on this). Please ensure that the species' scientific name matches that in the eBird record data. When finished, save and close the spreadsheet.
+4. Create a new R Markdown file for the new species in the top-level of repository where the other R Markdown files are located. This file should follow the same conventions as the other files (i.e. species' scientific name separated by hyphens). When finished, save and close the R Markdown file.
+5. Open the _\_bookdown.yml_ file. Insert the file name on a new line, prefixed by a hyphen, based on where the new species' page should appear in the book. When finished, save and close the text file.
+6. Now you will need to [make all the atlas graphs, maps, tables, and widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document.
 
 #### How can I change the common name for a species?
 
@@ -96,7 +105,7 @@ Please note that atlas administrators are generally responsible for this task. I
 3. Find the row that corresponds to the species which needs updating.
 4. Change the data in the "iucn_threat_status", "national_threat_status", or "qld_threat_status" column as needed (these correspond to the species' IUCN Red List status, national threat status, and Queensland status respectively).
 5. Save and close the spreadsheet.
-6. Now you will need to [remake the atlas' tables and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+6. Now you will need to [remake the atlas' tables and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using tables.
 
 #### How can I specify if a species' map should display only land-based, marine, or both types of sampling grid cells?
@@ -107,7 +116,7 @@ Please note that atlas administrators are generally responsible for this task. I
 3. Find the row that corresponds to the species which needs updating.
 4. Change the data in the "distribution" column to one of `land`, `marine` or `both`.
 5. Save and close the spreadsheet.
-6. Now you will need to [remake the atlas' graphs, maps, tables, and widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+6. Now you will need to [remake the atlas' graphs, maps, tables, and widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
 
 #### How can I change which graphs should be displayed for a particular species?
@@ -131,7 +140,7 @@ Please note that atlas administrators are generally responsible for this task. I
 4. Decide which maps should be displayed. The following codes are used to represent the maps: (`1`) reporting rates across the entire year, (`2`) reporting rates in summer, (`3`) reporting rates in autumn, (`4`) reporting rates in winter, (`5`) reporting rates in spring, and (`6`) detection.
 5. Enter the codes for the desired maps into the "maps" column, in order of preference and delimited by underscores. For instance, if just the reporting rate across the entire year is required, then enter the value `1` into the cell. If the reporting rate in autumn and winter are desired, then enter the value `3_4` into the cell.
 6. Save and close the spreadsheet.
-7. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+7. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and widgets.
 
 #### How can I change the size of the images containing the species' maps?
@@ -141,7 +150,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps. Here, you can specify the height and width (in inches) of images based on the number of panels that they contain. Now, change the numbers as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' maps and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+5. Now you will need to [remake the atlas' maps and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas PDF document using the new maps.
 
 #### How can I change the size of the images containing species' graphs?
@@ -161,7 +170,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps, and the subfield `colours` contains color codes for generating the color ramp  in [hex format](https://en.wikipedia.org/wiki/Web_colors). Here, you can specify the desired colors for the color ramp in order from the color that should be assigned to the lowest reporting rate to the color that should be assigned to the greatest reporting rate. Now, change the color codes as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How can I specify which eBird sampling protocols should be excluded from reporting rates?
@@ -171,7 +180,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `omit_protocol_names` contains codes for sampling events that should be excluded from reporting rate calculations (e.g. `Incidental`). Now, change the protocols as desired. If multiple protocols should be excluded, be sure to use the YAML format for specifying multiple values (e.g. see the `breeding_activity_names` subfield for example).
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' graphs, maps, tables, and interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+5. Now you will need to [remake the atlas' graphs, maps, tables, and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
 
 #### How can I specify which eBird breeding activity codes should be used for reporting breeding?
@@ -191,7 +200,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps and interactive widgets, and the subfield `minimum_required_checklists` contains the minimum number of total checklists required for a grid cell to be considered adequately sampled for calculating reporting rates. Now, change the threshold as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How can I specify the minimum number of total sampling events required for a grid cell to be considered adequately sampled for species' detection?
@@ -201,7 +210,7 @@ Please note that atlas administrators are generally responsible for this task. I
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `maps` field contains parameters that correspond to the species' maps and interactive widgets, and the subfield `minimum_required_events` contains the minimum number of total sampling events required for a grid cell to be considered adequately sampled for detection. Now, change the threshold as desired.
 4. Save and close the YAML _data/parameters/parameters.yml_ configuration file.
-5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+5. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How can I specify (or change) the name of an atlas grid cell?
@@ -212,7 +221,7 @@ Please note that atlas administrators are generally responsible for this task. I
 3. Find the row which corresponds to the grid cell of interest.
 4. Edit the text in the "name" column to the desired name for the grid cell.
 5. Save and close the _data/grid/grid.dbf_ dBASE file.
-6. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+6. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
 #### How do I remake the images for the Atlas surveyor sheet?
@@ -281,12 +290,12 @@ Please note that the update process should only be attempted by an atlas adminis
 6. Compress the new eBird database file into a `.zip` archive.
 7. Delete the older version of the eBird data base (i.e. the `.zip` file in the _data/records_ directory).
 8. Copy the zipped version of the new eBird database into the _data/records_ directory.
-9. Now you will need to [remake all the atlas graphs, maps, tables, and widgets and push them to the atlas' [online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
-11. Finally, you can commit the new version of the database to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using updated graphs, maps, tables, and interactive widgets.
+9. Now you will need to [remake all the atlas graphs, maps, tables, and widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-the-species-graphs-maps-tables-and-interactive-widgets).
+10. Finally, you can commit the new version of the database to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using updated graphs, maps, tables, and interactive widgets.
 
 #### Where is the atlas backed up?
 
-A complete back up of the atlas can be found in a [GitLab repository](https://gitlab.com/bird-team/brisbane-bird-atlas-backup). Please note that this repository is private and so cannot be viewed without authorization from one of the atlas' administrators.
+A complete back up of the atlas can be found in a [GitLab repository](https://gitlab.com/bird-team/brisbane-bird-atlas-backup). Please note that this repository is private and so cannot be viewed without authorization from one of the atlas administrators.
 
 #### What license is this project distributed under?
 
