@@ -297,6 +297,10 @@ Please note that the update process should only be attempted by an atlas adminis
 
 A complete back up of the atlas can be found in a [GitLab repository](https://gitlab.com/bird-team/brisbane-bird-atlas-backup). Please note that this repository is private and so cannot be viewed without authorization from one of the atlas administrators.
 
+#### I get an error when I try pushing new assets?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the elevation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). First, please verify that you have the `.Renviron` file located in your `$(USERPROFILE)` location (or `$(HOME)` location for Linux systems). Second, if you receive a message that contains the error code `WebDav; RFC 4918` then there was an issue uploading the assets in a previos attempt to upload the assets. To fix this, please open the GitHub data release and manually delete the asset files (i.e. `assets-maps.zip`, `assets-figures.zip`, `assets-graphs.zip`, `assets-widgets.zip`).
+
 #### What license is this project distributed under?
 
 This atlas is licensed under [GNU General Public License (GPL version 3)](https://github.com/bird-team/brisbane-bird-atlas/blob/master/LICENSE).
