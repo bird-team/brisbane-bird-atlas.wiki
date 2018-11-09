@@ -63,6 +63,8 @@ Please note that atlas administrators are generally responsible for this task. I
 5. Save and close the spreadsheet.
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new common names.
 
+Note that if you are changing the binomial (scientific) name for a species, there are many more fields that need to be modified, as many aspects of the atlas rely on consistent naming of species. Please do not attempt to do this without discussing with an atlas administrator first.
+
 #### How can I specify (or change) which image should be used for the species' profile picture?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose a new profile picture for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify an image for a species' profile picture, please follow these instructions:
