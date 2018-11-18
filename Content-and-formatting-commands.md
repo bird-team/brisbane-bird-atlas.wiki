@@ -8,6 +8,9 @@ The atlas also provides special commands for advanced text formatting (e.g. inse
 
 These special commands are listed below.
 
+* `render_image()`: Insert an image that is stored in the repository or accessed via a web address. For example ```{r}
+render_image("https://c1.staticflickr.com/5/4815/30949718827_37d6815204_b_d.jpg", caption = "The marshy plains of north east Brisbane. Photo by Louis Backstrom, Kedron Brook Wetlands, 15 Mar 2018")
+```
 *  `reference_list()`: Insert the complete reference list denoting all cited references in the atlas.
 *  `table_of_contents()`: Insert the table of contents. This command only affects the PDF document version of the atlas.
 *  `clear_page()`: Start the following content on a new page. This is commonly placed at the end of a section or chapter to indicate that the next section should start on a new page. This command only affects the PDF document version of the atlas.
