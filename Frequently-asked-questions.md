@@ -68,14 +68,15 @@ Note that if you are changing the binomial (scientific) name for a species, ther
 #### How can I specify (or change) which image should be used for the species' profile picture?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose a new profile picture for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify an image for a species' profile picture, please follow these instructions:
-1. To make sure that the new profile image remains available in the future, upload it to the atlas' [Flickr account](https://www.flickr.com/photos/159495711@N04/).
-2. Now find the URL for the image. To achieve this, (i) click on the "You" button in the menu for a list of all the photos, (ii) scroll down to find the photo that you just uploaded, (iii) click on the desired photo, (iv) click on the download button (![Download button](download-btn.png)), (iv) right click on the desired image size, and (v) select "Copy link address". For more information, see [Flickr's official help page on finding the URL for images](https://help.flickr.com/en_us/get-the-url-of-a-flickr-photo-S1Hnnmjym).
-3. Clone the repository to your computer.
-4. Open the _data/species/atlas_list.xlsx_ file.
-5. Find the row that corresponds to the species which needs updating.
-6. Copy the image URL into the "profile_url" column.
-7. Save and close the spreadsheet.
-8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new photo.
+1. The image must be sized in a 16:9 aspect ratio so that it fits correctly in the web and PDF versions of the Atlas.
+2. To make sure that the new profile image remains available in the future, upload it to the atlas' [Flickr account](https://www.flickr.com/photos/159495711@N04/).
+3. Now find the URL for the image. To achieve this, (i) click on the "You" button in the menu for a list of all the photos, (ii) scroll down to find the photo that you just uploaded, (iii) click on the desired photo, (iv) click on the download button (![Download button](download-btn.png)), (iv) right click on the desired image size, and (v) select "Copy link address". For more information, see [Flickr's official help page on finding the URL for images](https://help.flickr.com/en_us/get-the-url-of-a-flickr-photo-S1Hnnmjym).
+4. Clone the repository to your computer.
+5. Open the _data/species/atlas_list.xlsx_ file.
+6. Find the row that corresponds to the species which needs updating.
+7. Copy the image URL into the "profile_url" column.
+8. Save and close the spreadsheet.
+9. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new photo.
 
 #### How can I add an audio track for a species?
 
