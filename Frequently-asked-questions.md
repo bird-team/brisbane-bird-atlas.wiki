@@ -304,6 +304,10 @@ A complete back up of the atlas can be found in a [GitLab repository](https://gi
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the elevation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). First, please verify that you have the `.Renviron` file located in your `$(USERPROFILE)` location (or `$(HOME)` location for Linux systems). Second, if you receive a message that contains the error code `WebDav; RFC 4918` then there was an issue uploading the assets in a previos attempt to upload the assets. To fix this, please open the GitHub data release and manually delete the asset files (i.e. `assets-maps.zip`, `assets-figures.zip`, `assets-graphs.zip`, `assets-widgets.zip`).
 
+#### As an atlas administrator, what programs and files will I need on my computer?
+
+Atlas administrators will need the following programs installed to edit files locally and push changes to the repository: (i) [Atom](https://atom.io/) (or other text editor) and (ii) [GitHub client](https://desktop.github.com/) (or other Git interface). To make local previews of the atlas or build assets locally, administrators will also need, in addition to the previous programs, (iii) the [Docker client](https://www.docker.com/get-started), and (iv) [Cygwin](https://www.cygwin.com/) installed (only if using Windows). To push assets to the repository's online storage, in addition to the previous programs, administrators will also need (v) the `.Renviron` file with GitHub and Google tokens (this can be obtained by emailing one of that atlas administrators) copied into their "My Documents" folder (or equivalent on other operating systems).
+
 #### What license is this project distributed under?
 
 This atlas is licensed under [GNU General Public License (GPL version 3)](https://github.com/bird-team/brisbane-bird-atlas/blob/master/LICENSE).
