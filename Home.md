@@ -41,7 +41,7 @@ If you have any suggestions for improving these documents or have any remaining 
 * [How can I update the atlas with a new version of the eBird data set?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-update-the-atlas-with-a-new-version-of-the-ebird-data-set)
 * [Where is the atlas backed up?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#where-is-the-atlas-backed-up)
 * [I get an error when I try pushing new assets?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#i-get-an-error-when-i-try-pushing-new-assets)
-* [As an atlas administrator, what programs and files will I need on my computer?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#as-an-atlas-administrator-what-programs-and-files-will-need-i-need-on-my-computer)
+* [As an atlas administrator, what programs and files will I need on my computer?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#as-an-atlas-administrator-what-programs-and-files-will-i-need-on-my-computer)
 * [What license is this project distributed under?](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#what-license-is-this-project-distributed-under)
 
 ---
