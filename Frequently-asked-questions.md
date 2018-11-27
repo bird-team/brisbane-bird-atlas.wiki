@@ -336,7 +336,7 @@ Please note that the update process should only be attempted by an atlas adminis
 6. Compress the new eBird database file into a `.zip` archive.
 7. Delete the older version of the eBird data base (i.e. the `.zip` file in the _data/records_ directory).
 8. Copy the zipped version of the new eBird database into the _data/records_ directory.
-9. Now you will need to [remake all the atlas graphs, maps, tables, and widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+9. Now you will need to [remake all the atlas graphs, maps, tables, widgets, and surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 10. Finally, you can commit the new version of the database to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using updated graphs, maps, tables, and interactive widgets.
 
 #### Where is the atlas backed up?
