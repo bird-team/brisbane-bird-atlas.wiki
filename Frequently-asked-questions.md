@@ -241,18 +241,25 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I specify (or change) the checklist, kilometre, or minute target for an atlas grid cell?
 
-TODO
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate target, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the targets for a grid cell, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/grid/grid-metadata.xlsx_ spreadsheet file in Excel (or similar spreadsheet editing program).
+3. Find the row which corresponds to the grid cell of interest.
+4. Edit the numbers in the "checklist_target", "minute_target", "km_target" columns to the change the checklist, minute, and kilometre targets as desired.
+5. Save and close the _data/grid/grid-metadata.xlsx_ spreadsheet file.
+6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to save these changes.
 
 #### How can I specify (or change) the description of an atlas grid cell?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the name for a grid cell, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate description, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the description for a grid cell, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open the _data/grid/grid-metadata.xlsx_ spreadsheet file in Excel (or similar spreadsheet editing program).
 3. Find the row which corresponds to the grid cell of interest.
 4. Edit the text in the "description" column to the desired text for the grid cell.
 5. Save and close the _data/grid/grid-metadata.xlsx_ spreadsheet file.
 6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
-7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new interactive widgets.
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to save these changes.
 
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
