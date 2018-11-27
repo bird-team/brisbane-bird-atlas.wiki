@@ -239,17 +239,6 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
 
-#### How do I remake the images for the Atlas surveyor sheet?
-
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). **Please note that the code for producing the maps for the surveyor sheets are stored in a [different repository from the primary atlas repository](https://github.com/bird-team/sampling-grid-maps).** To update the maps, please follow these instructions:
-1. Clone the [bird-team/sampling-grid-maps](https://github.com/bird-team/sampling-grid-maps) repository to your computer.
-2. Open the command prompt (or terminal) and navigate to the directory where you have cloned the repository.
-3. Download a copy of the build environment using the command `make pull_image`.
-4. Ensure that you have obtained a copy of the _.Renviron_ file that contains secret passwords for interacting with the `brisbane-bird-atlas` GitHub repository. Specifically, it will require the `GOOGLE_TOKEN` variable for downloading Google map imagery. This file should be located in your HOME directory (e.g. `C:\\Users\\$USER\\Documents` or `/home/$USER`).
-5. Execute the command `make maps` to begin remaking the maps. Note that this command can take several hours to complete, though you can modify the `threads` parameter in the YAML `data/parameters/parameters.yml` file to reduce processing time.
-6. Now you should see the maps for each sampling grid in the _exports_ directory.
-7. Execute the command `make push_maps` to upload the maps to [GitHub for distribution](https://github.com/bird-team/sampling-grid-maps/releases/tag/v0.0.1).
-
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
