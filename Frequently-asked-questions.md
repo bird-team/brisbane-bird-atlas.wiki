@@ -239,6 +239,10 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Now you will need to [remake the atlas' interactive widgets and surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new interactive widgets.
 
+#### How can I specify (or change) the checklist, kilometre, or minute target for an atlas grid cell?
+
+TODO
+
 #### How can I specify (or change) the description of an atlas grid cell?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the name for a grid cell, please follow these instructions:
