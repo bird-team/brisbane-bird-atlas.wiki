@@ -153,7 +153,7 @@ Please note that atlas administrators are generally responsible for this task. I
 1. Clone the repository to your computer.
 2. Open the _data/species/atlas_list.xlsx_ file.
 3. Find the row that corresponds to the species which needs updating.
-4. Scroll right-wards to the "surveyor_sheet_checklist" column. Species that are associated with a value `TRUE` will appear in the checklists nad species that are associated with a value `FALSE` will not. Please change the value in the cell as desired.
+4. Scroll right-wards to the "surveyor_sheet_checklist" column. Species that are associated with a value `TRUE` will appear in the checklists and species that are associated with a value `FALSE` will not. Please change the value in the cell as desired.
 5. Save and close the spreadsheet.
 6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and widgets.
