@@ -281,6 +281,16 @@ Please note that atlas administrators are generally responsible for this task. I
 5. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 6. Finally, you can commit the new version of the parameters to the repository and push it to the master branch to save these changes.
 
+#### How can I change the text which appears on the last page of the surveyor sheets?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that text on the surveyor sheets should be changed, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To change the text in the surveyor sheets, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _templates/surveyor-sheet.Rmd_ Rmarkdown file in Atom (or preferred text editing program).
+3. Scroll to the end of the document. The plain English text (i.e. text that is not a latex command, such as `\vfill\null\columnbreak`, or R code) can be changed as desired to update the text. To change existing headers or insert new headers, refer to the `\section{}` and `subsection{}` latex commands. To specify which text should start on the second column of the page, place the ``\vfill\null\columnbreak` command before the text which should appear at the start of the second column.
+4. Save and close the _templates/surveyor-sheet.Rmd_ Rmarkdown file.
+5. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+6. Finally, you can commit the new version of the parameters to the repository and push it to the master branch to save these changes.
+
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
