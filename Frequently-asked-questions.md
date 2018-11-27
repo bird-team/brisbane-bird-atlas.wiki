@@ -263,7 +263,7 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I alter the formatting of the checklists in the surveyor sheets?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the checklist tables in the sampling sheets are not aligned correctly, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the appearance of the checklist tables in the surveyor sheets, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the checklist tables in the surveyor sheets are not aligned correctly, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the appearance of the checklist tables in the surveyor sheets, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open the _data/parameters/parameters.yml_ YAML file in Atom (or preferred text editing program).
 3. The parameters that control the appearance of the checklist table are under the `surveyor_sheets` and `checklist` keys. These can be used to control the number of pages that the table should be spread across (i.e. `number_of_pages`), the padding to align the table with the top of the page (i.e. `vertical_spacing`), padding to align the table to the centre of the page using padding for the left (i.e. `left_margin`) and right (i.e. `right_margin`) margins.
@@ -273,7 +273,13 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I customize the appearance of the imagery in the surveyor sheets?
 
-TODO
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the imagery in the surveyor sheets are not aligned correctly, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the appearance of the imagery in the surveyor sheets, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/parameters/parameters.yml_ YAML file in Atom (or preferred text editing program).
+3. The parameters that control the appearance of the images are under the `surveyor_sheets` and `maps` keys. These can be used to control the size of the images in inches (i.e. `width` and `height`), the zoom level of the imagery (`zoom_level`, with greater values resulting in greater zoom levels), and the type of the basemap shown under the sampling grids and eBird localities (i.e. `type`, with the following options available: `"terrain"`, `"satellite"`, `"roadmap"`, `"hybrid"`).
+4. Save and close the _data/parameters/parameters.yml_ YAML file.
+5. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+6. Finally, you can commit the new version of the parameters to the repository and push it to the master branch to save these changes.
 
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
