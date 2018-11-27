@@ -232,12 +232,12 @@ Please note that atlas administrators are generally responsible for this task. I
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that a sampling grid cell has been given an inappropriate name, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the name for a grid cell, please follow these instructions:
 1. Clone the repository to your computer.
-2. Open the _data/grid/grid.dbf_ dBASE file in Excel (or similar spreadsheet editing program).
+2. Open the _data/grid/grid-metadata.xlsx_ spreadsheet file in Excel (or similar spreadsheet editing program).
 3. Find the row which corresponds to the grid cell of interest.
 4. Edit the text in the "name" column to the desired name for the grid cell.
-5. Save and close the _data/grid/grid.dbf_ dBASE file.
-6. Now you will need to [remake the atlas' interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
-7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and interactive widgets.
+5. Save and close the _data/grid/grid-metadata.xlsx_ spreadsheet file.
+6. Now you will need to [remake the atlas' interactive widgets and surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new interactive widgets.
 
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
