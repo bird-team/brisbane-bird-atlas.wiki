@@ -147,7 +147,7 @@ Please note that atlas administrators are generally responsible for this task. I
 7. Now you will need to [remake the atlas' maps and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 8. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and widgets.
 
-#### How can I specify (or not) if a species' should appear in the surveyor sheet checklists?
+#### How can I specify (or not) if a species should appear in the surveyor sheet checklists?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and feel that a particular species should be omitted or present in the surveyor sheet checklists, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To change which species appear in the surveyor sheet checklists, please follow these instructions:
 1. Clone the repository to your computer.
