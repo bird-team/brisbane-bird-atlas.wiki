@@ -271,6 +271,10 @@ Please note that atlas administrators are generally responsible for this task. I
 5. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 6. Finally, you can commit the new version of the parameters to the repository and push it to the master branch to save these changes.
 
+#### How can I customize the appearance of the imagery in the surveyor sheets?
+
+TODO
+
 #### How can I update the underlying data used for calculating reporting rates by different vegetation types?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the vegetation data require updating, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the data, please follow these instructions:
