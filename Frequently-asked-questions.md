@@ -190,7 +190,7 @@ Please note that atlas administrators are generally responsible for this task. I
 
 #### How can I specify which eBird sampling protocols should be excluded from reporting rates?
 
-Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird sampling protocols should be excluded from reporting rates, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the sampling protocols used for calculating reporting rates, please follow these instructions:
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird sampling protocols should be excluded from reporting rates, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify which localities should be excluded, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open YAML _data/parameters/parameters.yml_ configuration file in Notepad (or similar plain text editing program).
 3. The `records` field contains parameters that correspond to the species' eBird records, and the subfield `omit_protocol_names` contains codes for sampling events that should be excluded from reporting rate calculations (e.g. `Incidental`). Now, change the protocols as desired. If multiple protocols should be excluded, be sure to use the YAML format for specifying multiple values (e.g. see the `breeding_activity_names` subfield for example).
@@ -271,6 +271,17 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to save these changes.
 
+#### How can I change the type of map displayed in a surveyor sheet?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that text on the surveyor sheets should be changed, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To change the map in a surveyor sheet, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open the _data/grid/grid-metadata.xlsx_ spreadsheet file in Excel (or similar spreadsheet editing program).
+3. Find the row which corresponds to the grid cell of interest.
+4. Edit the text in the "map_type" column to the desired map type for the grid cell. Available map types include: `terrain`, `satellite`, `roadmap`, and `hybrid`.
+5. Save and close the _data/grid/grid-metadata.xlsx_ spreadsheet file.
+6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to save these changes.
+
 #### How can I alter the formatting of the checklists in the surveyor sheets?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the checklist tables in the surveyor sheets are not aligned correctly, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the appearance of the checklist tables in the surveyor sheets, please follow these instructions:
@@ -286,7 +297,7 @@ Please note that atlas administrators are generally responsible for this task. I
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe that the imagery in the surveyor sheets are not aligned correctly, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the appearance of the imagery in the surveyor sheets, please follow these instructions:
 1. Clone the repository to your computer.
 2. Open the _data/parameters/parameters.yml_ YAML file in Atom (or preferred text editing program).
-3. The parameters that control the appearance of the images are under the `surveyor_sheets` and `maps` keys. These can be used to control the size of the images in inches (i.e. `width` and `height`), the zoom level of the imagery (`zoom_level`, with greater values resulting in greater zoom levels), and the type of the basemap shown under the sampling grids and eBird localities (i.e. `type`, with the following options available: `"terrain"`, `"satellite"`, `"roadmap"`, `"hybrid"`).
+3. The parameters that control the appearance of the images are under the `surveyor_sheets` and `maps` keys. These can be used to control the size of the images in inches (i.e. `width` and `height`), the zoom level of the imagery (`zoom_level`, with greater values resulting in greater zoom levels).
 4. Save and close the _data/parameters/parameters.yml_ YAML file.
 5. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 6. Finally, you can commit the new version of the parameters to the repository and push it to the master branch to save these changes.
