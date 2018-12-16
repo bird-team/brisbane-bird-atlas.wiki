@@ -198,6 +198,16 @@ Please note that atlas administrators are generally responsible for this task. I
 5. Now you will need to [remake the atlas' graphs, maps, tables, and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
 
+#### How can I specify which eBird sampling localities (e.g. hotspots) should be excluded from the atlas?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird sampling protocols should be excluded from reporting rates, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the sampling protocols used for calculating reporting rates, please follow these instructions:
+1. Clone the repository to your computer.
+2. Open _data/localities/exclude-locality-list.xlsx_ spreadsheet file in Microsoft Excel (or similar program).
+3. Add the eBird locality identifier (e.g. `L2559475`) for the locality which should be excluded to the first column.
+4. Save and close the spreadsheet file.
+5. Now you will need to [remake the atlas' graphs, maps, tables, and interactive widgets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
+6. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new graphs, maps, tables, and interactive widgets.
+
 #### How can I specify which eBird breeding activity codes should be used for reporting breeding?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and detect an error in which eBird activity codes should be used to monitor breeding activity, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To update the activity codes used to monitor breeding, please follow these instructions:
