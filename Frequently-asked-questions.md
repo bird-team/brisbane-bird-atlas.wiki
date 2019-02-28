@@ -92,6 +92,7 @@ Please note that atlas administrators are generally responsible for this task. I
 #### How can I remake all of the the species' graphs, maps, tables, and interactive widgets, and the surveyor sheets too?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and observed that all or some of the species' graphs, maps, tables, and interactive widgets need to be remade, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To complete this task, please follow these instructions:
+
 0. You will need Docker Desktop installed and running, as well as CygWin and the latest version of Rtools. Make sure Docker Desktop is allocated a sufficiently high CPU core count and RAM threshold, as this may cause errors down the line if it does not have sufficient resources.
 1. You will require a copy of the _.Renviron_ file that contains secret passwords for interacting with the `brisbane-bird-atlas` GitHub repository and Google Maps. This file should be located in your HOME directory (e.g. `C:\\Users\\$USER\\Documents` or `/home/$USER`). If you do not have a copy of this file, please contact the other atlas administrators. This .Renviron file also needs a valid GOOGLE_TOKEN string - see [issue 119](https://github.com/bird-team/brisbane-bird-atlas/issues/119) for instructions.
 2. Clone the repository to your computer.
