@@ -20,6 +20,7 @@ These special commands are listed below.
 * `species_title()`: Insert a title showing the scientific name and common name for the current species.
 * `render_species_audio()`: Insert an audio player to listen to the audio links associated with the species. This command only affects the online website version of the atlas.
 * `render_species_graph()`: Insert a graph displaying eBird data for the species.
+* `render_species_badges()`: Insert logos that link to species' accounts on other websites.
 * `render_species_profile()`: Insert a profile picture for the species.
 * `render_species_table()`: Insert a table summarizing eBird and threat status data for the species.
 * `render_species_widget()`: Insert an interactive widget showing data for the species. This command only affects the online website version of the atlas.

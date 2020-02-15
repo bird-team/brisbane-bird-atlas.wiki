@@ -160,6 +160,31 @@ Please note that atlas administrators are generally responsible for this task. I
 6. Now you will need to [remake the atlas' surveyor sheets and push them to the atlas' online storage](https://github.com/bird-team/brisbane-bird-atlas/wiki/Frequently-asked-questions#how-can-i-remake-all-of-the-the-species-graphs-maps-tables-and-interactive-widgets-and-the-surveyor-sheets-too).
 7. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document using the new maps and widgets.
 
+#### How can I add an external resource badge (logo/link) for a species?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose an audio track for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify or add a new audio track for a species, please follow these instructions:
+1. Clone the repository to your computer.
+2. Identify which external resource you want to update (e.g. eBird).
+3. Identify the web address (URL) to which the badge should link (e.g. the species' account on eBird).
+4. Identify the column name that contains the links for the desired external resource (e.g. `ebird_link`). You can find these column names listed under the `external_resource_column_names` parameter in _data/parameters/parameters.yaml_ file.
+5. Open the _data/species/atlas_list.xlsx_ file.
+6. Find the row that corresponds to the species which needs updating.
+7. Scroll right-wards to the column containing the links for the external resource (per step 4). Please change the value in the cell to the desired web address.
+8. Save and close the spreadsheet.
+9. Finally, you can commit the new version of the spreadsheet to the repository and push it to the master branch to begin rebuilding the atlas website and PDF document.
+
+#### How can I change the logo that appears in a badge?
+
+Please note that atlas administrators are generally responsible for this task. If you are not an administrator and wish to propose an audio track for a species, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To specify or add a new audio track for a species, please follow these instructions:
+1. Clone the repository to your computer.
+2. Copy the new logo image into the _data/logos_ folder.
+3. Open the _data/parameters/parameters.yaml_ file in Notepad.
+4. Change the parameter under `logos` and `external_resources` to the file path for the new image logo. Note that these paths must be relative (e.g. _data/logos/ala_small.svg_).
+5. Save and close the _data/parameters/parameters.yaml_ file.
+6. Open the command prompt, navigate to the directory containing atlas, execute the command `make badges`, and then close the command prompt.
+7. The corresponding badge should now be updated in the _assets/badges_ folder. You can check this by opening the file.
+9. Finally, you can commit the new version of the badge to the repository and push it to the master branch to begin rebuilding the atlas website with the new badge.
+
 #### How can I change the size of the images containing the species' maps?
 
 Please note that atlas administrators are generally responsible for this task. If you are not an administrator and believe the the sizes of the species' maps are inappropriate, please [post an issue on the repository's issue tracker](https://github.com/bird-team/brisbane-bird-atlas/issues/new). To change the size of the images containing the species' maps, please follow these instructions:
